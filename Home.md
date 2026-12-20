@@ -8,7 +8,7 @@
 把「丢了东西 / 捡到东西」发成一条启事：其他用户可以检索、留言提供线索，或在线提交认领申请；启事发布者审批通过后线下交接，最后点一下「确认归还完成」。
 
 - **技术栈**：Vue 3 + Vite 6 ｜ FastAPI 0.115 + SQLAlchemy 2 ｜ SQLite ｜ uvicorn
-- **代码仓库**：<https://github.com/RangerCao/CampusLostFound-dev>
+- **代码仓库**：<https://github.com/Liqiman1219/CampusLostFound-dev>
 - **公网地址**：<http://49.232.36.190:8002>
 - **演示账号**：管理员 `admin / admin123`（李其蔓）；普通用户 `chenlu / member123`（陈露）、`sunhao / member123`（孙浩）、`zhouyi / member123`（周怡）
 
